@@ -234,7 +234,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Team
 
-- **Anisha** - Full Stack Developer & Project Lead
+- **N B Harshitha** - Full Stack Developer & Project Lead
 - **GitHub**: [(https://github.com/harshitha-nb)]
 
 ## 🙏 Acknowledgments
