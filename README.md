@@ -235,7 +235,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👥 Team
 
 - **Anisha** - Full Stack Developer & Project Lead
-- **GitHub**: [@Anisha1121](https://github.com/Anisha1121)
+- **GitHub**: [(https://github.com/harshitha-nb)]
 
 ## 🙏 Acknowledgments
 
@@ -246,7 +246,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with ❤️ by [Anisha](https://github.com/Anisha1121)**
+**Made with ❤️ by [Harshitha](https://github.com/harshitha-nb)**
 
 *Empowering data-driven decisions through beautiful visualizations*
 
